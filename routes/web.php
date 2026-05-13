@@ -8,3 +8,7 @@ Route::get('/', function () {
 });
 
 Route::resource('ingredientes', IngredienteController::class);
+
+use App\Http\Controllers\PratoController;
+
+Route::resource('pratos', PratoController::class);
